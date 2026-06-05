@@ -51,18 +51,6 @@ The application implements the following classical techniques:
 - OCR evaluation
 - PDF reconstruction
 
-## Screenshots
-
-> Replace these placeholders with actual screenshots from your run.
-
-| Main Window | Settings Page |
-|---|---|
-| `docs/screenshots/main_window.png` | `docs/screenshots/settings_page.png` |
-
-| Original vs Enhanced Preview | Report Viewer |
-|---|---|
-| `docs/screenshots/preview.png` | `docs/screenshots/report_viewer.png` |
-
 ## Project Structure
 
 ```text
